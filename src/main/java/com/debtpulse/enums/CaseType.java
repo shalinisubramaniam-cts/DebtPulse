@@ -1,0 +1,2 @@
+package com.debtpulse.enums;
+public enum CaseType { CIVIL_SUIT, ARBITRATION_PROCEEDING, DRT_FILING, CRIMINAL_COMPLAINT, SARFAESI_ACTION }
